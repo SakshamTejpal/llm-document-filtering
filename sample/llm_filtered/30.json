@@ -1,0 +1,216 @@
+{
+  "appId": "30",
+  "count": 7,
+  "notes": [
+    {
+      "title": "Day of Defeat update released",
+      "date": "2018-08-21 13:30:31",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2444779293780539331",
+      "content": "A small update for Day of Defeat is now available:\r\n\r\nEngine\r\n[list]\r\n[*] Fixed bug in skybox image loading \r\n[*] Fixed bug in demo command processing\r\n[*] Prevent certain path characters from being used in commands\r\n[*] Enforce certain extensions be used for files specified in some commands\r\n[/list]",
+      "tags": [
+        {
+          "bug": "[*] Fixed bug in skybox image loading "
+        },
+        {
+          "bug": "[*] Fixed bug in demo command processing"
+        }
+      ]
+    },
+    {
+      "title": "Day of Defeat update released",
+      "date": "2017-07-10 17:30:13",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2078825132647751718",
+      "content": "We have updated the public release of Day of Defeat.\r\n\r\nChanges in this update are: \r\n[list]\r\n[*]Fixed crash when entering certain malformed strings into the game console. Thanks to Marshal Webb from BackConnect, Inc for reporting this.\r\n[*]Fixed crash when loading a specially crafted malformed BSP file. Thanks to Grant Hernandez (@Digital_Cold) for reporting this.\r\n[*]Fixed malformed SAV files allowing arbitrary files to be written into the game folder. Thanks to Vsevolod Saj for reporting this.\r\n[*]Fixed a crash when quickly changing weapons that are consumable. Thanks to Sam Vanheer for reporting this.\r\n[*]Fixed crash when setting custom decals\r\n[/list]",
+      "tags": [
+        {
+          "bug": "[*]Fixed crash when entering certain malformed strings into the game console. Thanks to Marshal Webb from BackConnect, Inc for reporting this."
+        },
+        {
+          "bug": "[*]Fixed crash when loading a specially crafted malformed BSP file. Thanks to Grant Hernandez (@Digital_Cold) for reporting this."
+        },
+        {
+          "bug": "[*]Fixed malformed SAV files allowing arbitrary files to be written into the game folder. Thanks to Vsevolod Saj for reporting this."
+        },
+        {
+          "bug": "[*]Fixed a crash when quickly changing weapons that are consumable. Thanks to Sam Vanheer for reporting this."
+        },
+        {
+          "bug": "[*]Fixed crash when setting custom decals"
+        }
+      ]
+    },
+    {
+      "title": "Day of Defeat update released",
+      "date": "2017-07-10 17:30:13",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3819571008260687206",
+      "content": "We have updated the public release of Day of Defeat.\r\n\r\nChanges in this update are: \r\n[list]\r\n[*]Fixed crash when entering certain malformed strings into the game console. Thanks to Marshal Webb from BackConnect, Inc for reporting this.\r\n[*]Fixed crash when loading a specially crafted malformed BSP file. Thanks to Grant Hernandez (@Digital_Cold) for reporting this.\r\n[*]Fixed malformed SAV files allowing arbitrary files to be written into the game folder. Thanks to Vsevolod Saj for reporting this.\r\n[*]Fixed a crash when quickly changing weapons that are consumable. Thanks to Sam Vanheer for reporting this.\r\n[*]Fixed crash when setting custom decals\r\n[/list]",
+      "tags": [
+        {
+          "bug": "[*]Fixed crash when entering certain malformed strings into the game console. Thanks to Marshal Webb from BackConnect, Inc for reporting this."
+        },
+        {
+          "bug": "[*]Fixed crash when loading a specially crafted malformed BSP file. Thanks to Grant Hernandez (@Digital_Cold) for reporting this."
+        },
+        {
+          "bug": "[*]Fixed malformed SAV files allowing arbitrary files to be written into the game folder. Thanks to Vsevolod Saj for reporting this."
+        },
+        {
+          "bug": "[*]Fixed a crash when quickly changing weapons that are consumable. Thanks to Sam Vanheer for reporting this."
+        },
+        {
+          "bug": "[*]Fixed crash when setting custom decals"
+        }
+      ]
+    },
+    {
+      "title": "Day of Defeat update released",
+      "date": "2013-04-02 20:33:02",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1478591738299316040",
+      "content": "We have released a Beta update for Day of Defeat. \r\nChanges in this update are: \r\n<ul><li>Enable detail textures for maps that support them\r\n</ul>",
+      "tags": [
+        {
+          "feature": "Enable detail textures for maps that support them"
+        }
+      ]
+    },
+    {
+      "title": "Day of Defeat Beta released",
+      "date": "2013-03-13 20:12:32",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1478591738299298255",
+      "content": "Day of Defeat is now available as a Beta. This beta adds Linux and OS X support. \r\n\r\nThis beta involves significant changes for all platforms and your testing is appreciated, please report any bugs to our GitHub page, https://github.com/ValveSoftware/halflife/issues. \r\n\r\nLinux and OS X users can simply install the Day of Defeat application to access the beta. For Windows users right click the game in your Library, choose properties and then go to the Beta tab. Select the SteamPipe beta to start testing. Under windows to opt out of testing simply deselect the beta option on this same page. If you opt into the Beta under Windows please use the Local Files tab in Steam to validate your install once you have opted into the beta.",
+      "tags": [
+        {
+          "feature": "This beta adds Linux and OS X support."
+        }
+      ]
+    },
+    {
+      "title": "Day of Defeat Beta released",
+      "date": "2013-03-13 20:12:32",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3819571008260687841",
+      "content": "Day of Defeat is now available as a Beta. This beta adds Linux and OS X support. \r\n\r\nThis beta involves significant changes for all platforms and your testing is appreciated, please report any bugs to our GitHub page, https://github.com/ValveSoftware/halflife/issues. \r\n\r\nLinux and OS X users can simply install the Day of Defeat application to access the beta. For Windows users right click the game in your Library, choose properties and then go to the Beta tab. Select the SteamPipe beta to start testing. Under windows to opt out of testing simply deselect the beta option on this same page. If you opt into the Beta under Windows please use the Local Files tab in Steam to validate your install once you have opted into the beta.",
+      "tags": [
+        {
+          "feature": "This beta adds Linux and OS X support."
+        }
+      ]
+    },
+    {
+      "title": "GoldSrc Dedicated Server Update Released",
+      "date": "2011-09-26 16:14:00",
+      "url": "http://store.steampowered.com/news/6362/",
+      "content": " \nUpdates to the GoldSrc Dedicated Server have been released. The updates will be applied automatically when your Steam client is restarted. The major changes include:<br><br><ul style=\"padding-bottom: 0px; margin-bottom: 0px;\" ><li>Added sv_logsecret support<br><li>Added sv_filetransfermaxsize to limit the size of a file the game server will try to send to a client<br><li>Added halflife.wad and xeon.wad to the not allowed to download to a client list<br><li>Increased max heapsize of 128mbyte for the dedicated server, default to 40mb still<br><li>Added sv_allow_dlfile, if set to 1 and sv_downloadurl is set still allow local downloads<br><li>changed motd_write to only work if the process is running an active server and the command is from the console<br><li>prevented several client redirection exploits when connecting to a server<br><li>Changed \"Non-sprite set to glow!\\n\" debug console output to be dev only<br></ul>\t\t\t\t",
+      "tags": [
+        {
+          "feature": "Added sv_logsecret support"
+        },
+        {
+          "feature": "Added sv_filetransfermaxsize to limit the size of a file the game server will try to send to a client"
+        },
+        {
+          "feature": "Added halflife.wad and xeon.wad to the not allowed to download to a client list"
+        },
+        {
+          "balance_change": "Increased max heapsize of 128mbyte for the dedicated server, default to 40mb still"
+        },
+        {
+          "feature": "Added sv_allow_dlfile, if set to 1 and sv_downloadurl is set still allow local downloads"
+        },
+        {
+          "feature": "changed motd_write to only work if the process is running an active server and the command is from the console"
+        },
+        {
+          "bug": "prevented several client redirection exploits when connecting to a server"
+        },
+        {
+          "feature": "Changed \"Non-sprite set to glow!\\n\" debug console output to be dev only"
+        }
+      ]
+    }
+  ],
+  "tags": [
+    [
+      {
+        "bug": "[*] Fixed bug in skybox image loading "
+      },
+      {
+        "bug": "[*] Fixed bug in demo command processing"
+      }
+    ],
+    [
+      {
+        "bug": "[*]Fixed crash when entering certain malformed strings into the game console. Thanks to Marshal Webb from BackConnect, Inc for reporting this."
+      },
+      {
+        "bug": "[*]Fixed crash when loading a specially crafted malformed BSP file. Thanks to Grant Hernandez (@Digital_Cold) for reporting this."
+      },
+      {
+        "bug": "[*]Fixed malformed SAV files allowing arbitrary files to be written into the game folder. Thanks to Vsevolod Saj for reporting this."
+      },
+      {
+        "bug": "[*]Fixed a crash when quickly changing weapons that are consumable. Thanks to Sam Vanheer for reporting this."
+      },
+      {
+        "bug": "[*]Fixed crash when setting custom decals"
+      }
+    ],
+    [
+      {
+        "bug": "[*]Fixed crash when entering certain malformed strings into the game console. Thanks to Marshal Webb from BackConnect, Inc for reporting this."
+      },
+      {
+        "bug": "[*]Fixed crash when loading a specially crafted malformed BSP file. Thanks to Grant Hernandez (@Digital_Cold) for reporting this."
+      },
+      {
+        "bug": "[*]Fixed malformed SAV files allowing arbitrary files to be written into the game folder. Thanks to Vsevolod Saj for reporting this."
+      },
+      {
+        "bug": "[*]Fixed a crash when quickly changing weapons that are consumable. Thanks to Sam Vanheer for reporting this."
+      },
+      {
+        "bug": "[*]Fixed crash when setting custom decals"
+      }
+    ],
+    [
+      {
+        "feature": "Enable detail textures for maps that support them"
+      }
+    ],
+    [
+      {
+        "feature": "This beta adds Linux and OS X support."
+      }
+    ],
+    [
+      {
+        "feature": "This beta adds Linux and OS X support."
+      }
+    ],
+    [
+      {
+        "feature": "Added sv_logsecret support"
+      },
+      {
+        "feature": "Added sv_filetransfermaxsize to limit the size of a file the game server will try to send to a client"
+      },
+      {
+        "feature": "Added halflife.wad and xeon.wad to the not allowed to download to a client list"
+      },
+      {
+        "balance_change": "Increased max heapsize of 128mbyte for the dedicated server, default to 40mb still"
+      },
+      {
+        "feature": "Added sv_allow_dlfile, if set to 1 and sv_downloadurl is set still allow local downloads"
+      },
+      {
+        "feature": "changed motd_write to only work if the process is running an active server and the command is from the console"
+      },
+      {
+        "bug": "prevented several client redirection exploits when connecting to a server"
+      },
+      {
+        "feature": "Changed \"Non-sprite set to glow!\\n\" debug console output to be dev only"
+      }
+    ]
+  ]
+}

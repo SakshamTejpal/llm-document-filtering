@@ -1,0 +1,184 @@
+Processing App ID: 20
+  Evaluating Note: October 2, 2024 Update
+LLM Response: [
+{"bug": "[*] Fixed issue where the camera would shift after closing an in-game menu"},
+{"bug": "[*] Fixed font issues at high display resolutions"}
+]
+  Evaluating Note: Team Fortress Classic update released
+LLM Response: [
+{"bug": "* Fixed viewdemo command crashing for certain demo files"},
+{"bug": "* Security fix to client disconnect handling"},
+{"bug": "* Security fixes to console command handling"},
+{"bug": "* Security fix to client/server communications"},
+{"bug": "* Security fix to model loading"},
+{"bug": "* Security fixes to BSP and WAD loading"}
+]
+  Evaluating Note: Team Fortress Classic update released
+LLM Response: [
+{"bug": "[*] Fixed server crash when a medic heals a spy that was infected by an enemy medic while feigning death"},
+{"bug": "[*] Fixed holstered weapon incorrectly showing when using a func_tank"},
+{"bug": "[*] Fixed class/map configs sometimes failing to auto-load"},
+{"feature": "[*] Added support for civilian class config (named civilian.cfg)"},
+{"bug": "[*] Fixed setting monitor refresh rates through -freq when used with -nofbo"},
+{"bug": "[*] Fixed unnecessary texture rescaling with NPOT textures"},
+{"bug": "[*] Fixed slist command, will now show servers on the local network"},
+{"bug": "[*] Fixed progress bar for individual files in resource download always showing at 100%"},
+{"feature": "[*] Added auto-saving of several cvars (HL #2237)"},
+{"bug": "[*] Fixed missing localizations in spectator UI"},
+{"bug": "[*] Reordered columns in server browser to prevent game descriptions from being used to fake server player count"},
+{"bug": "[*] Fixed sv_cheats being settable by players in a multiplayer game (sv_cheats is now controlled by the server)"},
+{"bug": "[*] Security fixes to console commands"},
+{"bug": "[*] Security fixes to resource loading"}
+]
+  Evaluating Note: Team Fortress Classic updates released
+LLM Response: [{"feature": "[*] Added privilege checking to command execution. Commands originating outside of the client are now only able to execute commands that are considered to be safe. Commands such as 'connect', 'bind', 'quit' and certain cvars such as 'cl_filterstuffcmd' are now only executable by trusted sources."}, {"feature": "[*] Setting 'cl_filterstuffcmd' to a value greater than zero (e.g. 'cl_filterstuffcmd 1') will set a number of commands that are potentially abusable, such as 'say', 'fps_max', and 'setinfo', to also be only executable by privileged sources."}, {"bug": "[*] Fixed intermittent double weapon firing"}, {"bug": "[*] Fixed client incorrectly blocking download of custom sprays"}, {"bug": "[*] All custom resources downloaded from a server now have their file name's checked for safety before being allowed to download"}, {"bug": "[*] Invalid file extensions are now prevented in several commands"}, {"bug": "[*] Dynamic libraries are no longer searched for in custom resource directories"}, {"feature": "[*] Added additional file extensions to custom resource blocked extensions list"}, {"bug": "[*] Fixed buffer overflow in message delta parsing"}, {"bug": "[*] Fixed RCE in weapon message handling"}, {"bug": "[*] Fixed RCE in model loading"}, {"bug": "[*] Fixed buffer overflows in TGA and BMP loading"}, {"bug": "[*] Fixed buffer overflow in demo playback"}, {"bug": "[*] Fixed buffer overflows in model name loading"}, {"bug": "[*] Fixed buffer overflow in detail texture loading"}, {"bug": "[*] Fixed buffer overflow in console map listing"}, {"bug": "[*] Fixed command chaining in cvar's that specified config files to be passed to the 'exec' command"}]
+  Evaluating Note: Team Fortress Classic update released
+LLM Response: [{"bug": "[*] Fixed bug in skybox image loading "}, {"bug": "[*] Fixed bug in demo command processing"}]
+  Evaluating Note: Half-Life gets new patch, almost 19 years after launch
+LLM Response: []
+  Evaluating Note: Team Fortress Classic update released
+LLM Response: [{"bug":"[*]Fixed crash when entering certain malformed strings into the game console. Thanks to Marshal Webb from BackConnect, Inc for reporting this."}, {"bug":"[*]Fixed crash when loading a specially crafted malformed BSP file. Thanks to Grant Hernandez (@Digital_Cold) for reporting this."}, {"bug":"[*]Fixed malformed SAV files allowing arbitrary files to be written into the game folder. Thanks to Vsevolod Saj for reporting this."}, {"bug":"[*]Fixed a crash when quickly changing weapons that are consumable. Thanks to Sam Vanheer for reporting this."}, {"bug":"[*]Fixed crash when setting custom decals"}, {"bug":"[*]Fixed mouse clicks not recording reliably when in fullscreen"}, {"bug":"[*]Fixed crash when using the \"func_tankrocket\" entity"}]
+  Evaluating Note: Team Fortress Classic update released
+LLM Response: [{"bug":"[*]Fixed crash when entering certain malformed strings into the game console. Thanks to Marshal Webb from BackConnect, Inc for reporting this."}, {"bug":"[*]Fixed crash when loading a specially crafted malformed BSP file. Thanks to Grant Hernandez (@Digital_Cold) for reporting this."}, {"bug":"[*]Fixed malformed SAV files allowing arbitrary files to be written into the game folder. Thanks to Vsevolod Saj for reporting this."}, {"bug":"[*]Fixed a crash when quickly changing weapons that are consumable. Thanks to Sam Vanheer for reporting this."}, {"bug":"[*]Fixed crash when setting custom decals"}, {"bug":"[*]Fixed mouse clicks not recording reliably when in fullscreen"}, {"bug":"[*]Fixed crash when using the \"func_tankrocket\" entity"}, {"bug":"[*]Fixed spy disguise not working after a map change"}]
+  Evaluating Note: Team Fortress Classic Beta update released
+LLM Response: [
+{"bug":"[*]Fixed mouse clicks not recording reliably when in fullscreen"},
+{"bug":"[*]Fixed crash when using the \"func_tankrocket\" entity"}
+]
+  Evaluating Note: Team Fortress Classic Beta update released
+LLM Response: [
+{"bug":"[*]Fixed mouse clicks not recording reliably when in fullscreen"},
+{"bug":"[*]Fixed crash when using the \"func_tankrocket\" entity"}
+]
+  Evaluating Note: Team Fortress Classic update released
+LLM Response: [
+{"feature": "[*]Converted Team Fortress Classic to the new SteamPipe content system, for optimized delivery of the game "},
+{"feature": "[*]Added support for Mac OS X and Linux operating systems "},
+{"feature": "[*]Improved OpenGL rendering pipeline and output to leverage the capabilities in todays GPU "},
+{"bug": "[*]Numerous bug fixes"}
+]
+  Evaluating Note: Team Fortress Classic update released
+LLM Response: [
+{"feature": "[*]Converted Team Fortress Classic to the new SteamPipe content system, for optimized delivery of the game "},
+{"feature": "[*]Added support for Mac OS X and Linux operating systems "},
+{"feature": "[*]Improved OpenGL rendering pipeline and output to leverage the capabilities in todays GPU "},
+{"bug": "[*]Numerous bug fixes"}
+]
+  Evaluating Note: Team Fortress Classic Beta update released
+LLM Response: [
+{"balance_change":"[*]Increased max size of displayed servername to 64 characters"},
+{"bug":"[*]Door movement sound fixes, make sure you stop playing the moving sound if you get disrupted "},
+{"bug":"[*]Fixed crash if you hit retry while in control of a func_tank"},
+{"bug":"[*]Fixed sprays not loading from the correct path causing them not to update"}
+]
+  Evaluating Note: Team Fortress Classic Beta update released
+LLM Response: [
+{"balance_change":"[*]Increased max size of displayed servername to 64 characters"},
+{"bug":"[*]Door movement sound fixes, make sure you stop playing the moving sound if you get disrupted "},
+{"bug":"[*]Fixed crash if you hit retry while in control of a func_tank"},
+{"bug":"[*]Fixed sprays not loading from the correct path causing them not to update"}
+]
+  Evaluating Note: Team Fortress Classic Beta update released
+LLM Response: [
+{"bug": "[*]Clear any time based damage when changing teams"},
+{"bug": "[*]Reset the player view on spawn"},
+{"bug": "[*]Rate limit spy disguise changes to at most once per second, fixes server crash due to entity creation"},
+{"bug": "[*]Tell the server when the client dismisses all its menus. This fixes the bug where hitting jump after hiding the team menu will cause you to changeteam unexpectedly"},
+{"bug": "[*]Fix assorted crashes when users put certain values in their name"},
+{"bug": "[*]Added missing func_train event"}
+]
+  Evaluating Note: Team Fortress Classic Beta update released
+LLM Response: [
+{"bug": "[*]Clear any time based damage when changing teams"},
+{"bug": "[*]Reset the player view on spawn"},
+{"bug": "[*]Rate limit spy disguise changes to at most once per second, fixes server crash due to entity creation"},
+{"bug": "[*]Tell the server when the client dismisses all its menus. This fixes the bug where hitting jump after hiding the team menu will cause you to changeteam unexpectedly"},
+{"bug": "[*]Fix assorted crashes when users put certain values in their name"},
+{"bug": "[*]Added missing func_train event"}
+]
+  Evaluating Note: Team Fortress Classic Beta update released
+LLM Response: [
+{"bug":"[*]Fixed spawning in the wrong location in phased maps if spawn points were full"}
+]
+  Evaluating Note: Team Fortress Classic Beta update released
+LLM Response: [
+{"bug":"[*]Fixed spawning in the wrong location in phased maps if spawn points were full"}
+]
+  Evaluating Note: Team Fortress Classic Beta update released
+LLM Response: [{"bug": "<li>Fixed per class and map config files not being loaded\n"}]
+  Evaluating Note: Team Fortress Classic Beta update released
+LLM Response: [
+{"bug":"[*]Fixed per class and map config files not being loaded"}
+]
+Processing App ID: 30
+  Evaluating Note: Day of Defeat update released
+LLM Response: []
+  Evaluating Note: Day of Defeat update released
+LLM Response: [{"bug": "[*] Fixed bug in skybox image loading "}, {"bug": "[*] Fixed bug in demo command processing"}]
+  Evaluating Note: Day of Defeat update released
+LLM Response: [
+{"bug":"[*]Fixed crash when entering certain malformed strings into the game console. Thanks to Marshal Webb from BackConnect, Inc for reporting this."},
+{"bug":"[*]Fixed crash when loading a specially crafted malformed BSP file. Thanks to Grant Hernandez (@Digital_Cold) for reporting this."},
+{"bug":"[*]Fixed malformed SAV files allowing arbitrary files to be written into the game folder. Thanks to Vsevolod Saj for reporting this."},
+{"bug":"[*]Fixed a crash when quickly changing weapons that are consumable. Thanks to Sam Vanheer for reporting this."},
+{"bug":"[*]Fixed crash when setting custom decals"}
+]
+  Evaluating Note: Day of Defeat update released
+LLM Response: [
+{"bug":"[*]Fixed crash when entering certain malformed strings into the game console. Thanks to Marshal Webb from BackConnect, Inc for reporting this."},
+{"bug":"[*]Fixed crash when loading a specially crafted malformed BSP file. Thanks to Grant Hernandez (@Digital_Cold) for reporting this."},
+{"bug":"[*]Fixed malformed SAV files allowing arbitrary files to be written into the game folder. Thanks to Vsevolod Saj for reporting this."},
+{"bug":"[*]Fixed a crash when quickly changing weapons that are consumable. Thanks to Sam Vanheer for reporting this."},
+{"bug":"[*]Fixed crash when setting custom decals"}
+]
+  Evaluating Note: Day of Defeat update released
+LLM Response: [
+{"feature":"Enable detail textures for maps that support them"}
+]
+  Evaluating Note: Day of Defeat update released
+LLM Response: []
+  Evaluating Note: Day of Defeat update released
+LLM Response: []
+  Evaluating Note: Day of Defeat update released
+LLM Response: []
+  Evaluating Note: GoldSrc Dedicated Server Update Released
+LLM Response: [{"feature":"Added sv_logsecret support"},{"feature":"Added sv_filetransfermaxsize to limit the size of a file the game server will try to send to a client"},{"feature":"Added halflife.wad and xeon.wad to the not allowed to download to a client list"},{"balance_change":"Increased max heapsize of 128mbyte for the dedicated server, default to 40mb still"},{"feature":"Added sv_allow_dlfile, if set to 1 and sv_downloadurl is set still allow local downloads"},{"feature":"changed motd_write to only work if the process is running an active server and the command is from the console"},{"bug":"prevented several client redirection exploits when connecting to a server"},{"feature":"Changed \"Non-sprite set to glow!\\n\" debug console output to be dev only"}]
+Processing App ID: 40
+  Evaluating Note: Deathmatch Classic update released
+LLM Response: []
+  Evaluating Note: Deathmatch Classic update released
+LLM Response: [
+{"bug": "[*] Fixed bug in skybox image loading "},
+{"bug": "[*] Fixed bug in demo command processing"}
+]
+  Evaluating Note: Half-Life gets new patch, almost 19 years after launch
+LLM Response: []
+  Evaluating Note: Deathmatch Classic Update released
+LLM Response: [{"bug":"[*]Fixed crash when entering certain malformed strings into the game console. Thanks to Marshal Webb from BackConnect, Inc for reporting this."}, {"bug":"[*]Fixed crash when loading a specially crafted malformed BSP file. Thanks to Grant Hernandez (@Digital_Cold) for reporting this."}, {"bug":"[*]Fixed malformed SAV files allowing arbitrary files to be written into the game folder. Thanks to Vsevolod Saj for reporting this."}, {"bug":"[*]Fixed a crash when quickly changing weapons that are consumable. Thanks to Sam Vanheer for reporting this."}, {"bug":"[*]Fixed crash when setting custom decals"}]
+  Evaluating Note: Deathmatch Classic Update released
+LLM Response: [{"bug":"[*]Fixed crash when entering certain malformed strings into the game console. Thanks to Marshal Webb from BackConnect, Inc for reporting this."}, {"bug":"[*]Fixed crash when loading a specially crafted malformed BSP file. Thanks to Grant Hernandez (@Digital_Cold) for reporting this."}, {"bug":"[*]Fixed malformed SAV files allowing arbitrary files to be written into the game folder. Thanks to Vsevolod Saj for reporting this."}, {"bug":"[*]Fixed a crash when quickly changing weapons that are consumable. Thanks to Sam Vanheer for reporting this."}, {"bug":"[*]Fixed crash when setting custom decals"}]
+  Evaluating Note: Deathmatch Classic Update released
+LLM Response: [
+{"feature": "[*]Converted Deathmatch Classic to the new SteamPipe content system, for optimized delivery of the game"},
+{"feature": "[*]Added support for Mac OS X and Linux operating systems "},
+{"feature": "[*]Enabled Cloud support for save games "},
+{"feature": "[*]Improved OpenGL rendering pipeline and output to leverage the capabilities in todays GPU"},
+{"bug": "[*]Numerous bug fixes"}
+]
+  Evaluating Note: Deathmatch Classic Update released
+LLM Response: [
+{"feature": "[*]Converted Deathmatch Classic to the new SteamPipe content system, for optimized delivery of the game"},
+{"feature": "[*]Added support for Mac OS X and Linux operating systems "},
+{"feature": "[*]Enabled Cloud support for save games "},
+{"feature": "[*]Improved OpenGL rendering pipeline and output to leverage the capabilities in todays GPU"},
+{"bug": "[*]Numerous bug fixes"}
+]
+  Evaluating Note: Deathmatch Classic Beta updated
+LLM Response: [
+{"bug":"[*]Fixed 3rd party menus not displaying on the HUD"}
+]
+  Evaluating Note: Deathmatch Classic Beta updated
+LLM Response: [
+{"bug":"[*]Fixed 3rd party menus not displaying on the HUD"}
+]
+Execution time: 69.46 seconds for 76 notes.

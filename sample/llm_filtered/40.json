@@ -1,0 +1,254 @@
+{
+  "appId": "40",
+  "count": 9,
+  "notes": [
+    {
+      "title": "Deathmatch Classic update released",
+      "date": "2018-08-21 13:34:39",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2444779293780549691",
+      "content": "A small update for Deathmatch Classic is now available:\r\n\r\nEngine\r\n[list]\r\n[*] Fixed bug in skybox image loading \r\n[*] Fixed bug in demo command processing\r\n[*] Prevent certain path characters from being used in commands\r\n[*] Enforce certain extensions be used for files specified in some commands\r\n[/list]",
+      "tags": [
+        {
+          "bug": "[*] Fixed bug in skybox image loading "
+        },
+        {
+          "bug": "[*] Fixed bug in demo command processing"
+        }
+      ]
+    },
+    {
+      "title": "Deathmatch Classic Update released",
+      "date": "2017-07-10 17:30:38",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/2078825132647752775",
+      "content": "We have updated the public release of Deathmatch Classic.\r\n\r\nChanges in this update are: \r\n[list]\r\n[*]Fixed crash when entering certain malformed strings into the game console. Thanks to Marshal Webb from BackConnect, Inc for reporting this.\r\n[*]Fixed crash when loading a specially crafted malformed BSP file. Thanks to Grant Hernandez (@Digital_Cold) for reporting this.\r\n[*]Fixed malformed SAV files allowing arbitrary files to be written into the game folder. Thanks to Vsevolod Saj for reporting this.\r\n[*]Fixed a crash when quickly changing weapons that are consumable. Thanks to Sam Vanheer for reporting this.\r\n[*]Fixed crash when setting custom decals\r\n[/list]",
+      "tags": [
+        {
+          "bug": "[*]Fixed crash when entering certain malformed strings into the game console. Thanks to Marshal Webb from BackConnect, Inc for reporting this."
+        },
+        {
+          "bug": "[*]Fixed crash when loading a specially crafted malformed BSP file. Thanks to Grant Hernandez (@Digital_Cold) for reporting this."
+        },
+        {
+          "bug": "[*]Fixed malformed SAV files allowing arbitrary files to be written into the game folder. Thanks to Vsevolod Saj for reporting this."
+        },
+        {
+          "bug": "[*]Fixed a crash when quickly changing weapons that are consumable. Thanks to Sam Vanheer for reporting this."
+        },
+        {
+          "bug": "[*]Fixed crash when setting custom decals"
+        }
+      ]
+    },
+    {
+      "title": "Deathmatch Classic Update released",
+      "date": "2017-07-10 17:30:38",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3819571008260757812",
+      "content": "We have updated the public release of Deathmatch Classic.\r\n\r\nChanges in this update are: \r\n[list]\r\n[*]Fixed crash when entering certain malformed strings into the game console. Thanks to Marshal Webb from BackConnect, Inc for reporting this.\r\n[*]Fixed crash when loading a specially crafted malformed BSP file. Thanks to Grant Hernandez (@Digital_Cold) for reporting this.\r\n[*]Fixed malformed SAV files allowing arbitrary files to be written into the game folder. Thanks to Vsevolod Saj for reporting this.\r\n[*]Fixed a crash when quickly changing weapons that are consumable. Thanks to Sam Vanheer for reporting this.\r\n[*]Fixed crash when setting custom decals\r\n[/list]",
+      "tags": [
+        {
+          "bug": "[*]Fixed crash when entering certain malformed strings into the game console. Thanks to Marshal Webb from BackConnect, Inc for reporting this."
+        },
+        {
+          "bug": "[*]Fixed crash when loading a specially crafted malformed BSP file. Thanks to Grant Hernandez (@Digital_Cold) for reporting this."
+        },
+        {
+          "bug": "[*]Fixed malformed SAV files allowing arbitrary files to be written into the game folder. Thanks to Vsevolod Saj for reporting this."
+        },
+        {
+          "bug": "[*]Fixed a crash when quickly changing weapons that are consumable. Thanks to Sam Vanheer for reporting this."
+        },
+        {
+          "bug": "[*]Fixed crash when setting custom decals"
+        }
+      ]
+    },
+    {
+      "title": "Deathmatch Classic Update released",
+      "date": "2013-07-31 18:05:38",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1478591738299581052",
+      "content": "We have updated the public release of Deathmatch Classic. This update contains all the changes from the recent beta, thanks to the whole community for their help with testing and suggesting new features.\r\n\r\nChanges in this update are: \r\n[list]\r\n[*]Converted Deathmatch Classic to the new SteamPipe content system, for optimized delivery of the game\r\n[*]Added support for Mac OS X and Linux operating systems \r\n[*]Enabled Cloud support for save games \r\n[*]Improved OpenGL rendering pipeline and output to leverage the capabilities in todays GPU\r\n[*]Numerous bug fixes\r\n[/list]\r\n\r\n",
+      "tags": [
+        {
+          "feature": "[*]Converted Deathmatch Classic to the new SteamPipe content system, for optimized delivery of the game"
+        },
+        {
+          "feature": "[*]Added support for Mac OS X and Linux operating systems "
+        },
+        {
+          "feature": "[*]Enabled Cloud support for save games "
+        },
+        {
+          "feature": "[*]Improved OpenGL rendering pipeline and output to leverage the capabilities in todays GPU"
+        },
+        {
+          "bug": "[*]Numerous bug fixes"
+        }
+      ]
+    },
+    {
+      "title": "Deathmatch Classic Update released",
+      "date": "2013-07-31 18:05:38",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3819571008260757859",
+      "content": "We have updated the public release of Deathmatch Classic. This update contains all the changes from the recent beta, thanks to the whole community for their help with testing and suggesting new features.\r\n\r\nChanges in this update are: \r\n[list]\r\n[*]Converted Deathmatch Classic to the new SteamPipe content system, for optimized delivery of the game\r\n[*]Added support for Mac OS X and Linux operating systems \r\n[*]Enabled Cloud support for save games \r\n[*]Improved OpenGL rendering pipeline and output to leverage the capabilities in todays GPU\r\n[*]Numerous bug fixes\r\n[/list]\r\n\r\n",
+      "tags": [
+        {
+          "feature": "[*]Converted Deathmatch Classic to the new SteamPipe content system, for optimized delivery of the game"
+        },
+        {
+          "feature": "[*]Added support for Mac OS X and Linux operating systems "
+        },
+        {
+          "feature": "[*]Enabled Cloud support for save games "
+        },
+        {
+          "feature": "[*]Improved OpenGL rendering pipeline and output to leverage the capabilities in todays GPU"
+        },
+        {
+          "bug": "[*]Numerous bug fixes"
+        }
+      ]
+    },
+    {
+      "title": "Deathmatch Classic Beta updated",
+      "date": "2013-07-31 17:29:55",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1478591738299581017",
+      "content": "We have released an update to Deathmatch Classic. This update contains the following:\r\n[list]\r\n[*]Fixed 3rd party menus not displaying on the HUD\r\n[/list]",
+      "tags": [
+        {
+          "bug": "[*]Fixed 3rd party menus not displaying on the HUD"
+        }
+      ]
+    },
+    {
+      "title": "Deathmatch Classic Beta updated",
+      "date": "2013-07-31 17:29:55",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3819571008260757915",
+      "content": "We have released an update to Deathmatch Classic. This update contains the following:\r\n[list]\r\n[*]Fixed 3rd party menus not displaying on the HUD\r\n[/list]",
+      "tags": [
+        {
+          "bug": "[*]Fixed 3rd party menus not displaying on the HUD"
+        }
+      ]
+    },
+    {
+      "title": "Deathmatch Classic Beta released",
+      "date": "2013-03-29 19:07:10",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1478591738299315748",
+      "content": "Deathmatch Classic  is now available as a Beta. This beta adds Linux and OS X support. \r\n\r\nThis beta involves significant changes for all platforms and your testing is appreciated, please report any bugs to our GitHub page, https://github.com/ValveSoftware/halflife/issues. \r\n\r\nLinux and OS X users can simply install the Deathmatch Classic  application to access the beta. For Windows users right click the game in your Library, choose properties and then go to the Beta tab. Select the SteamPipe beta to start testing. Under windows to opt out of testing simply deselect the beta option on this same page. If you opt into the Beta under Windows please use the Local Files tab in Steam to validate your install once you have opted into the beta.",
+      "tags": [
+        {
+          "feature": "This beta adds Linux and OS X support."
+        }
+      ]
+    },
+    {
+      "title": "Deathmatch Classic Beta released",
+      "date": "2013-03-29 19:07:10",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/3819571008260757964",
+      "content": "Deathmatch Classic  is now available as a Beta. This beta adds Linux and OS X support. \r\n\r\nThis beta involves significant changes for all platforms and your testing is appreciated, please report any bugs to our GitHub page, https://github.com/ValveSoftware/halflife/issues. \r\n\r\nLinux and OS X users can simply install the Deathmatch Classic  application to access the beta. For Windows users right click the game in your Library, choose properties and then go to the Beta tab. Select the SteamPipe beta to start testing. Under windows to opt out of testing simply deselect the beta option on this same page. If you opt into the Beta under Windows please use the Local Files tab in Steam to validate your install once you have opted into the beta.",
+      "tags": [
+        {
+          "feature": "This beta adds Linux and OS X support."
+        }
+      ]
+    }
+  ],
+  "tags": [
+    [
+      {
+        "bug": "[*] Fixed bug in skybox image loading "
+      },
+      {
+        "bug": "[*] Fixed bug in demo command processing"
+      }
+    ],
+    [
+      {
+        "bug": "[*]Fixed crash when entering certain malformed strings into the game console. Thanks to Marshal Webb from BackConnect, Inc for reporting this."
+      },
+      {
+        "bug": "[*]Fixed crash when loading a specially crafted malformed BSP file. Thanks to Grant Hernandez (@Digital_Cold) for reporting this."
+      },
+      {
+        "bug": "[*]Fixed malformed SAV files allowing arbitrary files to be written into the game folder. Thanks to Vsevolod Saj for reporting this."
+      },
+      {
+        "bug": "[*]Fixed a crash when quickly changing weapons that are consumable. Thanks to Sam Vanheer for reporting this."
+      },
+      {
+        "bug": "[*]Fixed crash when setting custom decals"
+      }
+    ],
+    [
+      {
+        "bug": "[*]Fixed crash when entering certain malformed strings into the game console. Thanks to Marshal Webb from BackConnect, Inc for reporting this."
+      },
+      {
+        "bug": "[*]Fixed crash when loading a specially crafted malformed BSP file. Thanks to Grant Hernandez (@Digital_Cold) for reporting this."
+      },
+      {
+        "bug": "[*]Fixed malformed SAV files allowing arbitrary files to be written into the game folder. Thanks to Vsevolod Saj for reporting this."
+      },
+      {
+        "bug": "[*]Fixed a crash when quickly changing weapons that are consumable. Thanks to Sam Vanheer for reporting this."
+      },
+      {
+        "bug": "[*]Fixed crash when setting custom decals"
+      }
+    ],
+    [
+      {
+        "feature": "[*]Converted Deathmatch Classic to the new SteamPipe content system, for optimized delivery of the game"
+      },
+      {
+        "feature": "[*]Added support for Mac OS X and Linux operating systems "
+      },
+      {
+        "feature": "[*]Enabled Cloud support for save games "
+      },
+      {
+        "feature": "[*]Improved OpenGL rendering pipeline and output to leverage the capabilities in todays GPU"
+      },
+      {
+        "bug": "[*]Numerous bug fixes"
+      }
+    ],
+    [
+      {
+        "feature": "[*]Converted Deathmatch Classic to the new SteamPipe content system, for optimized delivery of the game"
+      },
+      {
+        "feature": "[*]Added support for Mac OS X and Linux operating systems "
+      },
+      {
+        "feature": "[*]Enabled Cloud support for save games "
+      },
+      {
+        "feature": "[*]Improved OpenGL rendering pipeline and output to leverage the capabilities in todays GPU"
+      },
+      {
+        "bug": "[*]Numerous bug fixes"
+      }
+    ],
+    [
+      {
+        "bug": "[*]Fixed 3rd party menus not displaying on the HUD"
+      }
+    ],
+    [
+      {
+        "bug": "[*]Fixed 3rd party menus not displaying on the HUD"
+      }
+    ],
+    [
+      {
+        "feature": "This beta adds Linux and OS X support."
+      }
+    ],
+    [
+      {
+        "feature": "This beta adds Linux and OS X support."
+      }
+    ]
+  ]
+}
